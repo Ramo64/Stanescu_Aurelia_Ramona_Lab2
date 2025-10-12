@@ -1,0 +1,21 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Threading.Tasks;
+using Microsoft.EntityFrameworkCore;
+using Stanescu_Aurelia_Ramona_Lab2.Models;
+
+namespace Stanescu_Aurelia_Ramona_Lab2.Data
+{
+    public class Stanescu_Aurelia_Ramona_Lab2Context : DbContext
+    {
+        public Stanescu_Aurelia_Ramona_Lab2Context (DbContextOptions<Stanescu_Aurelia_Ramona_Lab2Context> options)
+            : base(options)
+        {
+        }
+
+        public DbSet<Stanescu_Aurelia_Ramona_Lab2.Models.Book> Books { get; set; } = default!;
+        public DbSet<Stanescu_Aurelia_Ramona_Lab2.Models.Publisher> Publishers { get; set; } = default!;
+        public DbSet<Stanescu_Aurelia_Ramona_Lab2.Models.Author> Authors { get; set; } = default!;
+    }
+}
