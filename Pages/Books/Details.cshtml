@@ -35,6 +35,19 @@
         <dd class="col-sm-10">
             @Html.DisplayFor(model => model.Book.PublishingDate)
         </dd>
+        <dt class="col-sm-2">
+            @Html.DisplayNameFor(model => model.Book.BookCategories)
+        </dt>
+        <dd class="col-sm-10">
+            @{
+                // Iterăm prin colecția de legături BookCategory (care a fost încărcată în OnGetAsync)
+                foreach (var categoryLink in Model.Book.BookCategories)
+                {
+                    // Afișăm numele categoriei
+                    @categoryLink.Category.CategoryName @: &nbsp; | &nbsp; 
+                }
+            }
+        </dd>
     </dl>
 </div>
 <div>

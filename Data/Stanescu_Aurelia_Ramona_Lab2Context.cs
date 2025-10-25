@@ -17,5 +17,6 @@ namespace Stanescu_Aurelia_Ramona_Lab2.Data
         public DbSet<Stanescu_Aurelia_Ramona_Lab2.Models.Book> Books { get; set; } = default!;
         public DbSet<Stanescu_Aurelia_Ramona_Lab2.Models.Publisher> Publishers { get; set; } = default!;
         public DbSet<Stanescu_Aurelia_Ramona_Lab2.Models.Author> Authors { get; set; } = default!;
+        public DbSet<Stanescu_Aurelia_Ramona_Lab2.Models.Category> Category { get; set; } = default!;
     }
 }

@@ -23,5 +23,8 @@ namespace Stanescu_Aurelia_Ramona_Lab2.Models
 
         public int? PublisherID { get; set; }
 
-        public Publisher? Publisher { get; set; } } //navigation property
+        public Publisher? Publisher { get; set; }
+        public ICollection<BookCategory>? BookCategories { get; set; }
+    }
+
 }
